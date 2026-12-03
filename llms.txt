@@ -10,6 +10,7 @@
 - [Site visits](docs/site-visits.md): what to measure on three visits before a machine arrives - door width, counter height, a twenty-minute crowd count.
 - [Rent structures](docs/rent-structures.md): four ways a venue and an operator split the money, and the six items to write down before signing.
 - [Payment setups](docs/payment-setups.md): cash, QR, card or prepaid, judged by the daily admin each one creates, plus the three reconciliation checks.
+- [Delivery and day one](docs/delivery-day.md): the route, the signature on the delivery note, floor and sightline, power and network tested at the spot, and the first ten transactions.
 
 ## Company
 

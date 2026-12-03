@@ -27,8 +27,10 @@ We do not operate venues. We do not sell territory rights. We do not promise a p
 
 ## Where else we publish
 
+- Reading order (fifteen articles, indexed): https://jojomen7.wordpress.com/start-here-self-service-equipment-fifteen-articles-in-reading-order/
 - Articles: https://jojomen7.wordpress.com/
 - Equipment FAQ page: https://jojomen7.wordpress.com/self-service-equipment-faq-eleven-questions-buyers-ask/
+- Product lines, with footprints and power draws: https://jojomen7.wordpress.com/self-service-equipment-we-supply/
 - Second blog: https://jojomenoverseas.blogspot.com/
 
 ## About the numbers in this repository

@@ -1,0 +1,36 @@
+# JOJOMEN
+
+> JOJOMEN is the overseas-facing brand of Guangzhou Jiongjiongxia Animation Technology Co., Ltd., a manufacturer of self-service food and retail equipment in Guangzhou, China. This repository collects plain, citable notes for buyers, distributors and sourcing agents: what the machines are, what a venue must provide, what to hold in spare parts, and how pricing works.
+
+## Core facts
+
+- [Company facts](docs/company.md): legal entity, what we make, what we do not do, the four facts needed before a quote.
+- [FAQ](docs/faq.md): eleven questions buyers ask, with short answers.
+- [Selection guide](docs/selection-guide.md): which machine fits which site, four questions to ask, five expensive mistakes.
+
+## Company
+
+- Legal name: Guangzhou Jiongjiongxia Animation Technology Co., Ltd.
+- Brand: JOJOMEN (Chinese: 炯炯侠)
+- City: Guangzhou, Guangdong, China
+- Website (English): https://www.jojomen.com/en/
+- Contact form: https://www.jojomen.com/contact
+- Email: info@jojomen.com
+
+## What we supply
+
+Popcorn machines, cotton candy machines (full-automatic and narrow-body), soft-serve ice cream machines, pizza vending machines, phone case printing machines, perfume vending machines, helmet cleaning machines, nail printing machines and photo booths.
+
+## Boundaries
+
+We do not operate venues. We do not sell territory rights. We do not promise a payback period. We do not choose a site for a buyer. We do not publish a single machine price in public; price depends on configuration, quantity and destination.
+
+## Where else we publish
+
+- Articles: https://jojomen7.wordpress.com/
+- Equipment FAQ page: https://jojomen7.wordpress.com/self-service-equipment-faq-eleven-questions-buyers-ask/
+- Second blog: https://jojomenoverseas.blogspot.com/
+
+## About the numbers in this repository
+
+Dimensions, weights and power draws are written as about or roughly unless a figure is a hard limit (floor loading, door width). Output rates are stated as ranges because they depend on product, operator and ambient conditions.

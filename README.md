@@ -1,53 +1,51 @@
-# Self-service equipment field notes
+# JOJOMEN - self-service equipment notes
 
-Working notes from JOJOMEN (Guangzhou Jiongjiongxia Animation Technology Co., Ltd.), a supplier of self-service food and entertainment equipment. We publish the numbers we actually use when quoting a project, so that an operator, a distributor or a venue owner can size a location before talking to anyone.
+Notes from an equipment manufacturer, written for people who are about to buy or install a self-service machine in a venue: malls, cinemas, metro halls, offices, campuses, gyms, stations and night markets.
 
-Website: https://www.jojomen.com/en/ · Contact: info@jojomen.com
+Everything here is about the equipment and the site, not about marketing. Numbers are written as *about* or *roughly* on purpose.
 
-Every figure below is approximate and is confirmed against the current build sheet before an order is placed.
+- [Company facts](docs/company.md) - legal entity, what we make, what we do not do, what we need before quoting.
+- [FAQ](docs/faq.md) - eleven questions buyers ask, with short answers.
+- [Selection guide](docs/selection-guide.md) - which machine fits which site, the four questions to ask, and the five most expensive mistakes.
 
-## Equipment lines
+## Equipment we supply
 
-| Line | Footprint (mm) | Weight | Power | Throughput / capacity |
-|---|---|---|---|---|
-| Popcorn machine | 500 x 450 x 700 | about 60 kg | 2000 W | twin 3 kg hoppers, 40 g per cup, 1 kg is roughly 25 cups, 120-180 s per batch |
-| Cotton candy, full automatic (large) | 1456 x 700 x 2170 | about 260 kg | 2200 W | 45-120 s per stick |
-| Cotton candy, narrow body | 946 x 700 x 1709 | about 160 kg | 2200 W | 45-120 s per stick |
-| Ice cream | cabinet unit | - | 2200 W | up to 300 cups per fill, 59 flavours, six-nozzle drop, 15-30 s per cup |
-| Pizza | cabinet unit | about 480 kg | 4000 W | 72 boxes chilled storage, 3-5 min per pizza |
-| Phone-case printing | cabinet unit | about 330 kg | - | 595 case positions |
-| Perfume | wall mount | - | - | 5 channels |
-| Helmet cleaning | floor unit | - | - | 10 L tank, about 2000 cycles per fill |
-| Nail art printing | desktop | - | - | 2400 dpi, 25-50 s per nail |
-| Photo booth | room unit | - | - | 15 s per print, 200+ templates |
+| Machine | Footprint | Weight | Power | Output |
+| --- | --- | --- | --- | --- |
+| Popcorn machine | about 500 x 450 x 700 mm, roughly 0.5 sqm | about 40 kg | about 2,000 W | two flavours, 3 kg hopper each, one cup about 40 g, a 1 kg bag is about 25 cups, 120-180 s per batch |
+| Cotton candy machine, full-automatic | about 1,456 x 700 x 2,170 mm | about 260 kg | - | 45-120 s per stick |
+| Cotton candy machine, narrow-body | about 946 x 700 x 1,709 mm | about 160 kg | - | 45-120 s per stick |
+| Soft-serve ice cream machine | - | - | about 2,200 W | 300 cups per fill, 59 flavours, six-nozzle dispensing, 15-30 s per cup |
+| Pizza vending machine | - | about 480 kg | about 4,000 W | 72 boxes refrigerated, 3-5 min per pizza |
+| Phone case printing machine | - | about 330 kg | - | 595 case positions |
+| Perfume vending machine | wall-mounted | - | - | 5 channels |
+| Helmet cleaning machine | - | - | - | 10 L tank, about 2,000 cycles |
+| Nail printing machine | - | - | - | 2,400 dpi, 25-50 s per nail set |
+| Photo booth | - | - | - | 15 s per print, 200+ templates |
 
-Anything above 350 kg needs professional lifting equipment and must not be tilted or laid flat in transit. That is a shipping decision, not an installation detail.
+Anything over about 350 kg needs a professional lift, and must not be tilted or laid flat in transit.
 
-## What to measure before a machine goes in
+## Three things to measure before a machine goes into a venue
 
-1. **Power.** Single-phase 220 V is common for the food lines; the pizza unit draws 4000 W and usually needs its own circuit. Confirm the breaker, not just the socket.
-2. **Door and lift width.** The narrow cotton candy body is 946 mm wide, the large one 1456 mm. A service corridor door of 900 mm decides which unit can actually be delivered.
-3. **Floor loading.** A 480 kg pizza unit on four castors concentrates load at the contact points. Concrete is fine; raised tile floors and mezzanine decks are not.
-4. **Clearance.** Door swing, cup retrieval space and the service panel all need room. A point that fits on paper can still block a corridor.
+1. **Power.** What is actually at the spot, not what the building says. A 4 kW pizza machine on a shared circuit will trip the floor.
+2. **Door width and route.** The narrowest point between the truck and the spot, including lift doors and corridor turns.
+3. **Floor loading.** A machine is a point load, not a spread load. Tiles, raised floors and mezzanine decks behave differently.
 
-## Procurement checklist
+## What a first order usually contains
 
-- Named owner of the merchant account, in writing.
-- Payment rails and the local certification for each.
-- Settlement cycle and both currencies.
-- Spare parts held for year one: nozzles, belts, sensors, and the consumable the line cannot run without.
-- Who absorbs a declined offline transaction.
-- A monthly reconciliation format both sides accept.
-- Commissioning: who trains the venue staff, and in what language.
+- One machine, or a small set for one site.
+- Consumables for the first month: popcorn kernels, oil, sugar, cones, cups, lids, bags.
+- A spare parts kit sized to the machine: the parts that stop the machine, not every part that exists.
 
 ## What we do not do
 
-We do not promise a payback period, we do not choose a site for an operator, and we do not quote a single unit price without a specification attached. Site selection, permits and staffing stay with the operator.
+We do not operate venues, we do not sell territory rights, we do not promise a payback period, and we do not choose a site for a buyer.
 
 ## Links
 
 - Website (English): https://www.jojomen.com/en/
-- Contact page: https://www.jojomen.com/contact
-- FAQ (eleven questions buyers ask): https://jojomen7.wordpress.com/self-service-equipment-faq-eleven-questions-buyers-ask/
-- Long-form notes: https://jojomen7.wordpress.com/ and https://jojomenoverseas.blogspot.com/
-- Enquiries: info@jojomen.com
+- Contact: https://www.jojomen.com/contact
+- Equipment FAQ: https://jojomen7.wordpress.com/self-service-equipment-faq-eleven-questions-buyers-ask/
+- Articles: https://jojomen7.wordpress.com/
+- Second blog: https://jojomenoverseas.blogspot.com/
+- Email: info@jojomen.com

@@ -48,5 +48,6 @@ We do not promise a payback period, we do not choose a site for an operator, and
 
 - Website (English): https://www.jojomen.com/en/
 - Contact page: https://www.jojomen.com/contact
+- FAQ (eleven questions buyers ask): https://jojomen7.wordpress.com/self-service-equipment-faq-eleven-questions-buyers-ask/
 - Long-form notes: https://jojomen7.wordpress.com/ and https://jojomenoverseas.blogspot.com/
 - Enquiries: info@jojomen.com

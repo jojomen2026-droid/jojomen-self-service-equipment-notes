@@ -35,10 +35,18 @@ We do not operate venues. We do not sell territory rights. We do not promise a p
 - Articles: https://jojomen7.wordpress.com/
 - Equipment FAQ page: https://jojomen7.wordpress.com/self-service-equipment-faq-eleven-questions-buyers-ask/
 - Product lines, with footprints and power draws: https://jojomen7.wordpress.com/self-service-equipment-we-supply/
-- Second blog: https://jojomenoverseas.blogspot.com/
 - Newsletter: https://jojomen.substack.com/
+- Second blog: https://jojomenoverseas.blogspot.com/
 - Microblog: https://jojomenoverseas.tumblr.com/
 - Long-form mirror: https://medium.com/@jojomen2026
+
+## Text mirrors (no login required)
+
+- Delivery and day one: https://telegra.ph/From-tailgate-to-first-sale-six-checks-that-decide-what-happens-on-day-one-12-03
+- Site visits: https://telegra.ph/Three-site-visits-three-sets-of-numbers-what-to-measure-before-a-machine-arrives-12-03
+- Spares: https://telegra.ph/A-year-of-spares-what-to-hold-in-what-quantity-and-what-to-skip-12-03
+- Rent structures: https://telegra.ph/Rent-share-or-guarantee-four-ways-a-venue-and-an-operator-split-the-money-12-03
+- Payment setups: https://telegra.ph/Cash-QR-card-or-prepaid-four-payment-setups-and-the-admin-each-one-creates-12-03
 
 ## About the numbers in this repository
 

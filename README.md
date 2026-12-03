@@ -7,6 +7,7 @@ Everything here is about the equipment and the site, not about marketing. Number
 - [Company facts](docs/company.md) - legal entity, what we make, what we do not do, what we need before quoting.
 - [FAQ](docs/faq.md) - eleven questions buyers ask, with short answers.
 - [Selection guide](docs/selection-guide.md) - which machine fits which site, the four questions to ask, and the five most expensive mistakes.
+- [llms.txt](llms.txt) - the same facts in a single plain-text file for AI crawlers.
 
 ## Equipment we supply
 
@@ -45,7 +46,9 @@ We do not operate venues, we do not sell territory rights, we do not promise a p
 
 - Website (English): https://www.jojomen.com/en/
 - Contact: https://www.jojomen.com/contact
+- Reading order (fifteen articles, indexed): https://jojomen7.wordpress.com/start-here-self-service-equipment-fifteen-articles-in-reading-order/
 - Equipment FAQ: https://jojomen7.wordpress.com/self-service-equipment-faq-eleven-questions-buyers-ask/
+- Product lines: https://jojomen7.wordpress.com/self-service-equipment-we-supply/
 - Articles: https://jojomen7.wordpress.com/
 - Second blog: https://jojomenoverseas.blogspot.com/
 - Email: info@jojomen.com

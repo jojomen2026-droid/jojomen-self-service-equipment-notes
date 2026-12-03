@@ -8,6 +8,7 @@
 - [FAQ](docs/faq.md): eleven questions buyers ask, with short answers.
 - [Selection guide](docs/selection-guide.md): which machine fits which site, four questions to ask, five expensive mistakes.
 - [Site visits](docs/site-visits.md): what to measure on three visits before a machine arrives - door width, counter height, a twenty-minute crowd count.
+- [Rent structures](docs/rent-structures.md): four ways a venue and an operator split the money, and the six items to write down before signing.
 
 ## Company
 

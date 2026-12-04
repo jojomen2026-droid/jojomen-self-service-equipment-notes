@@ -20,9 +20,11 @@
 - Legal name: Guangzhou Jiongjiongxia Animation Technology Co., Ltd.
 - Brand: JOJOMEN (Chinese: 炯炯侠)
 - City: Guangzhou, Guangdong, China
+- Address (English): Room 19-20, Block C, No. 6, Shixin Road, Dalong Street, Panyu District, Guangzhou, Guangdong, China
 - Website (English): https://www.jojomen.com/en/
 - Contact form: https://www.jojomen.com/contact
 - Email: info@jojomen.com
+- Phone / WhatsApp: +86 13360039847
 
 ## What we supply
 
@@ -43,6 +45,8 @@ We do not operate venues. We do not sell territory rights. We do not promise a p
 - Second blog: https://jojomenoverseas.blogspot.com/
 - Microblog: https://jojomenoverseas.tumblr.com/
 - Long-form mirror: https://medium.com/@jojomen2026
+- Microblog (Bluesky): https://bsky.app/profile/jojomen2026.bsky.social
+- Developer notes (Dev.to): https://dev.to/jojomen
 
 ## Text mirrors (no login required)
 
@@ -54,6 +58,7 @@ We do not operate venues. We do not sell territory rights. We do not promise a p
 - Payment setups: https://telegra.ph/Cash-QR-card-or-prepaid-four-payment-setups-and-the-admin-each-one-creates-12-03
 - Maintenance routine: https://telegra.ph/Ten-daily-actions-that-keep-a-self-service-machine-out-of-trouble-12-04
 - Wear list: https://telegra.ph/Which-parts-wear-first-a-wear-list-for-self-service-machines-12-04
+- Remote monitoring: https://telegra.ph/Remote-monitoring-on-a-self-service-machine-six-things-to-specify-before-you-buy-12-04
 
 ## About the numbers in this repository
 

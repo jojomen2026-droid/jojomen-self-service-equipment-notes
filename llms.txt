@@ -11,6 +11,7 @@
 - [Rent structures](docs/rent-structures.md): four ways a venue and an operator split the money, and the six items to write down before signing.
 - [Payment setups](docs/payment-setups.md): cash, QR, card or prepaid, judged by the daily admin each one creates, plus the three reconciliation checks.
 - [Delivery and day one](docs/delivery-day.md): the route, the signature on the delivery note, floor and sightline, power and network tested at the spot, and the first ten transactions.
+- [Seasonal product mix](docs/seasonal-mix.md): temperature, event, commute and occasion seasons, how to switch SKUs without changing the machine, and when to drop a product.
 
 ## Company
 
@@ -43,6 +44,7 @@ We do not operate venues. We do not sell territory rights. We do not promise a p
 ## Text mirrors (no login required)
 
 - Delivery and day one: https://telegra.ph/From-tailgate-to-first-sale-six-checks-that-decide-what-happens-on-day-one-12-03
+- Seasonal product mix: https://telegra.ph/What-sells-in-which-season-building-a-product-mix-that-survives-twelve-months-12-04
 - Site visits: https://telegra.ph/Three-site-visits-three-sets-of-numbers-what-to-measure-before-a-machine-arrives-12-03
 - Spares: https://telegra.ph/A-year-of-spares-what-to-hold-in-what-quantity-and-what-to-skip-12-03
 - Rent structures: https://telegra.ph/Rent-share-or-guarantee-four-ways-a-venue-and-an-operator-split-the-money-12-03

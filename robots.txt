@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jojomen2026-droid.github.io/jojomen-self-service-equipment-notes/sitemap.xml
